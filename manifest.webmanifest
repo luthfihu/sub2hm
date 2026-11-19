@@ -1,0 +1,16 @@
+{
+  "name": "Blok Sub-2 HM",
+  "short_name": "Sub-2 HM",
+  "description": "Jadwal latihan half marathon sub 2:00 dengan checklist, zona HR, dan PR.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f0",
+  "theme_color": "#eef2f0",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
